@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #638db8;
+  }
+  
+  .container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .card {
+    background: rgb(177, 75, 123);
+    padding: 35px;
+    width: 550px;
+    text-align: center;
+    border-radius: 35px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  }
+  
+  .profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 0%;
+    border: 4px solid #c05a2a;
+    margin-bottom: 15px;
+  }
+  
+  h2 {
+    margin: 5px 0;
+  }
+  
+  h4 {
+    color: rgb(26, 171, 228);
+    margin: 5px 0 15px;
+  }
+  
+  .skills {
+    margin: 15px 0;
+  }
+  
+  .skills span {
+    display: inline-block;
+    background: #648063;
+    padding: 6px 12px;
+    margin: 5px;
+    border-radius: 20px;
+    font-size: 14px;
+  }
+  
+  .contact p {
+    margin: 5px 0;
+    font-size: 14px;
+  }
+  
